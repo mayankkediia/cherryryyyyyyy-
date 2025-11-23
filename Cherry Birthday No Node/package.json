@@ -1,0 +1,10 @@
+{
+  "name": "cherry-birthday-static",
+  "version": "1.0.0",
+  "description": "Static birthday website for Cherry",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Static site - open index.html'"
+  }
+}
